@@ -1,0 +1,103 @@
+{
+  "recipient": "Kunjaa",
+  "sender": "Your best friend",
+  "birthday": "14 February",
+  "pin": "1419",
+  "hint": "Your birthday, day then month",
+  "intro": "Touch the blossom",
+  "heading": "Happy Birthday",
+  "wish": "I wish I could wrap up every little moment you’ve made me smile. Here are a few of my favorites.",
+  "letter": [
+    "I still smile when I think about that walk by the sea. We took the long way back, then went around again because neither of us wanted to say goodnight.",
+    "That’s what being with you feels like. Even on an ordinary Tuesday, I want one more walk, one more story, five more minutes in the kitchen with you.",
+    "This year I hope you get the adventure you’ve been dreaming of, slow mornings with good coffee, and so many reasons to laugh that your cheeks hurt.",
+    "Happy birthday, my love. I’ll take the long way home with you every time."
+  ],
+  "final": "Here’s to a lifetime of five more minutes.",
+  "bookTitle": "The Story of Us",
+  "typingMs": 34,
+  "photos": [
+    {
+      "file": "0.webp",
+      "heading": "My Favourite Person",
+      "caption": "A little piece of my happiness.",
+      "note": "Kunjaa, some people come into our lives and quietly become a part of everything. You are that person for me. Looking at this picture makes me realise how lucky I am to have someone with whom I can be completely myself. No matter how much life changes, I hope we never lose these smiles or the beautiful bond behind them."
+    },
+    {
+      "file": "1.webp",
+      "heading": "A Heart Full of Love",
+      "caption": "Happiness in its purest form.",
+      "note": "There is something so beautiful about this little moment. The innocent smile, the warmth and the happiness captured here make this picture incredibly special. Kunjaa, I hope life always gives you countless little reasons to smile like this. You deserve all the love, kindness and happiness that this world has to offer."
+    },
+    {
+      "file": "2.webp",
+      "heading": "Those Golden Days",
+      "caption": "Same uniform, countless memories.",
+      "note": "Look at us, Kunjaa! If only we could go back to those days, even just for a little while. Wearing the same uniform, sharing laughter and making memories without realising how precious they would become. We were so busy living those moments that we never thought we would miss them this much someday."
+    },
+    {
+      "file": "3.webp",
+      "heading": "Our Little World",
+      "caption": "Three souls, endless stories.",
+      "note": "Back then, we probably thought it was just another ordinary day together. But now, looking at this picture, I wish we could live those simple moments once more. The random conversations, silly jokes and happiness of simply being together. Kunjaa, growing older makes me realise that those ordinary days were actually some of the extraordinary ones."
+    },
+    {
+      "file": "4.webp",
+      "heading": "Where It All Began",
+      "caption": "Before we knew how fast time flies.",
+      "note": "Sometimes I wish we could go back to being these little kids, when our biggest worries were homework and school bells. We had no idea how quickly the years would pass or how much life would change. Kunjaa, if those little versions of us could see us today, I wonder how happy they would be to know that our story is still being written."
+    },
+    {
+      "file": "5.webp",
+      "heading": "Beyond the Distance",
+      "caption": "Distance can never erase us.",
+      "note": "Airports hold so many emotions that words can never fully explain. Life may take us to different places, introduce us to new people and keep us busy with different dreams. But Kunjaa, no matter where life takes us, you will always have a special place in my heart. Some friendships are simply too precious for distance to change."
+    },
+    {
+      "file": "6.webp",
+      "heading": "Through Every Chapter",
+      "caption": "Growing older, staying close.",
+      "note": "From those little school uniforms to dressing up and taking beautiful pictures together, look how far we have come. So much has changed over the years, yet some things still feel exactly the same. Kunjaa, I feel incredibly lucky that you are a part of my story. I hope there are a thousand more chapters waiting for us."
+    },
+    {
+      "file": "7.webp",
+      "heading": "Not the Last Page",
+      "caption": "Here's to a lifetime of us.",
+      "note": "If I could ask life for one thing, it would be to let us grow old with the same laughter and silliness we have today. Years from now, I hope we look back at these pictures together and laugh about everything we once were. Happy Birthday, Kunjaaaa! This book may have a last page, but I hope our friendship never does."
+    }
+  ],
+  "fonts": {
+    "script": "script.woff2",
+    "serif": "serif.woff2"
+  },
+  "style": {
+    "ink": "#732945",
+    "accent": "#b74768",
+    "center": "#fff8ef",
+    "edge": "#f7b5c6",
+    "titleSize": "clamp(42px, 7vw, 88px)",
+    "bodySize": "clamp(19px, 2vw, 25px)"
+  },
+  "flowerHue": 0,
+  "flowerDensity": 1,
+  "particles": 1,
+  "speed": 1,
+  "transitionSeconds": 1.9,
+  "music": {
+    "enabled": true,
+    "file": "",
+    "volume": 0.32
+  },
+  "show": {
+    "intro": true,
+    "pin": true,
+    "blossom": true,
+    "wish": true,
+    "flame": true,
+    "cake": true,
+    "gallery": true,
+    "lamp": true,
+    "letter": true,
+    "finale": true
+  }
+}
